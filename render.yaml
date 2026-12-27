@@ -15,6 +15,15 @@ services:
       - key: ORDER_SIMULATOR_STEP_MS
         value: "15000"
       - key: DATABASE_URL
-        sync: false
+        fromDatabase:
+          name: twiggy-genie-db
+          property: connectionString
       - key: LLM_API_KEY
         sync: false
+
+databases:
+  - name: twiggy-genie-db
+    databaseName: twiggy_genie
+    user: twiggy_genie
+    plan: free
+    region: singapore

@@ -8,4 +8,6 @@ COPY . .
 RUN npm run build:web
 ENV NODE_ENV=production
 EXPOSE 3000
-CMD ["npm", "run", "start:api"]
+# Free Render services don't support pre-deploy commands. Bootstrap the database
+# before serving requests; both commands are safe to rerun after a free-instance wake.
+CMD ["sh", "-c", "npm run db:migrate && npm run db:seed && npm run start:api"]

@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --red: #b43812;
+  --ink: #251e19;
+  --line: #e2d9cc;
+  --muted: #675f57;
+  --cream: #fff9ef;
+  color: var(--ink);
+  background: var(--cream);
+  font:
+    16px/1.5 'Segoe UI',
+    Arial,
+    sans-serif;
+}
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+button,
+a,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+button,
+a {
+  cursor: pointer;
+  font-weight: 600;
+  background: none;
+  border: none;
+  text-decoration: none;
+  padding: 10px 12px;
+  min-height: 44px;
+}
+button:hover,
+a:hover {
+  color: var(--red);
+}
+button:disabled {
+  opacity: 0.58;
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid #854124;
+  outline-offset: 3px;
+}
+.primary,
+.button,
+.cartbar {
+  background: var(--red);
+  color: white;
+  border-radius: 9px;
+  padding: 12px 21px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-weight: 650;
+}
+.primary:hover,
+.button:hover,
+.cartbar:hover {
+  background: #912b0d;
+  color: white;
+}
+header,
+.row,
+.modal-header,
+.qty,
+.chips,
+.logo,
+.ask {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header {
+  height: 82px;
+  border-bottom: 1px solid var(--line);
+  padding: 0 max(5%, (100% - 1240px)/2);
+}
+.logo {
+  gap: 6px;
+  letter-spacing: -1.6px;
+  color: var(--red);
+  font:
+    bold 29px Arial,
+    sans-serif;
+  margin-right: auto;
+}
+.logo i {
+  font: italic 28px Georgia;
+  color: var(--ink);
+  letter-spacing: -1px;
+}
+.hero,
+#how,
+footer,
+.workspace {
+  width: min(90%, 1240px);
+  margin: auto;
+}
+
+.line,
+.dish,
+.preview-card,
+.assistant,
+.user,
+.rules {
+  overflow-wrap: anywhere;
+}
+
+.cartbar,
+.full-width,
+aside .primary,
+.sheet .primary {
+  width: 100%;
+}
+dialog {
+  width: min(94%, 620px);
+  max-height: 90dvh;
+  border: 0;
+  padding: 24px;
+  border-radius: 16px;
+  color: inherit;
+}
+dialog::backdrop {
+  background: #251e1966;
+}
+.modal-header,
+.row {
+  justify-content: space-between;
+}
+.app-shell {
+  background: white;
+}

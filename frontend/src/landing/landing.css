@@ -1,0 +1,392 @@
+.thali {
+  width: 100%;
+  display: block;
+  max-height: 560px;
+}
+h1 {
+  font:
+    normal clamp(54px, 5.7vw, 84px)/0.99 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+}
+em {
+  color: var(--red);
+}
+p,
+small,
+details,
+.rules,
+footer {
+  color: var(--muted);
+}
+.intro p {
+  font-size: 19px;
+  max-width: 440px;
+  margin: 24px 0 30px;
+}
+.ask {
+  background: white;
+  border: 1px solid #cbbdaf;
+  box-shadow: 0 5px 0 #4820090c;
+  padding: 8px 8px 8px 18px;
+  border-radius: 14px;
+  max-width: 560px;
+}
+.ask input,
+.ask textarea {
+  min-width: 0;
+  flex: 1;
+  border: 0;
+  resize: none;
+  outline: 0;
+}
+.ask:focus-within {
+  outline: 2px solid var(--red);
+}
+h2 {
+  font-size: 26px;
+  letter-spacing: -0.8px;
+}
+h3 {
+  font-size: 18px;
+}
+#explore select,
+#explore input {
+  background: white;
+  border: 1px solid #cbbdaf;
+  border-radius: 8px;
+  min-width: 0;
+  padding: 10px 12px;
+  height: 48px;
+}
+.menu-title select {
+  margin-left: 8px;
+}
+#explore > p {
+  margin: 10px 0 22px;
+}
+.menu-controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+}
+.menu-count {
+  min-height: 54px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 36px;
+}
+.menu-list article {
+  border-top: 1px solid var(--line);
+  padding: 22px 0;
+}
+.menu-list .row {
+  margin: 6px 0;
+  align-items: start;
+}
+.menu-list p,
+.menu-list small {
+  font-size: 14px;
+}
+.menu-list details,
+.about-genie details {
+  border: none;
+  padding: 0;
+}
+.menu-list summary,
+.about-genie summary {
+  padding: 12px 0;
+  font-weight: 600;
+}
+.menu-list button {
+  padding-left: 0;
+}
+.more {
+  display: block;
+  margin: 16px auto 0;
+  border: 1px solid var(--red);
+  color: var(--red);
+  border-radius: 10px;
+}
+
+.cover {
+  text-align: center;
+  padding: clamp(42px, 7vh, 86px) 16px 0;
+  overflow: hidden;
+}
+.cover h1 {
+  font-size: clamp(56px, 7vw, 106px);
+  line-height: 0.96;
+}
+.cover p {
+  margin: 23px auto;
+  font-size: clamp(17px, 1.5vw, 21px);
+}
+.home-actions,
+.landing footer,
+.locate,
+.menu-title,
+.menu-count {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.home-actions {
+  justify-content: center;
+}
+.plate {
+  width: min(780px, 98vw);
+  margin: 24px auto -12%;
+  transform-origin: center;
+}
+.plate .thali {
+  max-height: none;
+}
+#genie {
+  position: relative;
+  background: #9f2e10;
+  color: white;
+  padding: clamp(72px, 12vw, 180px) 5%;
+}
+#genie:before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 20px;
+  background: repeating-conic-gradient(#fff3dc 0 25%, transparent 0 50%) 0
+    0/20px 20px;
+}
+.story {
+  margin: auto;
+  max-width: 1140px;
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 6%;
+}
+.story h2 {
+  font: normal clamp(42px, 5vw, 78px)/1.1 Georgia;
+  letter-spacing: -0.04em;
+}
+.story em {
+  color: #ffda91;
+}
+.story h3 {
+  font-size: 28px;
+}
+.story p {
+  color: #fff2df;
+  margin: 12px 0 24px;
+  max-width: 400px;
+  font-size: 18px;
+}
+.story input {
+  color: var(--ink);
+}
+.landing footer {
+  padding: 32px 0;
+  justify-content: space-between;
+}
+.landing footer .logo {
+  margin: 0;
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .plate {
+      animation: serve linear both;
+      animation-timeline: view();
+      animation-range: entry 0% exit 65%;
+    }
+    .story > * {
+      animation: arrive linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+    @keyframes serve {
+      from {
+        transform: rotate(-22deg) scale(0.88);
+      }
+      to {
+        transform: rotate(15deg) scale(1.02);
+      }
+    }
+    @keyframes arrive {
+      from {
+        transform: translateY(45px);
+        opacity: 0.3;
+      }
+      to {
+        transform: none;
+        opacity: 1;
+      }
+    }
+  }
+}
+.browse {
+  background: white;
+  min-height: 100vh;
+}
+.browse header {
+  background: var(--cream);
+}
+#explore {
+  width: min(90%, 1200px);
+  margin: auto;
+  padding: 36px 0 80px;
+}
+.menu-title,
+.menu-count {
+  justify-content: space-between;
+}
+.menu-title h1 {
+  font-size: clamp(35px, 4vw, 56px);
+  line-height: 1.12;
+}
+#explore .menu-controls {
+  grid-template-columns: 2fr repeat(3, minmax(0, 1fr));
+}
+.return {
+  display: none;
+}
+.shops {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 24px;
+}
+.shop {
+  padding: 0;
+  text-align: left;
+  font-weight: 400;
+  min-width: 0;
+}
+.photo-note {
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+.shop-art {
+  position: relative;
+  display: block;
+  aspect-ratio: 2;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--cream);
+}
+.shop-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.shop-art span {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: #21170fee;
+  color: white;
+  font: 600 14px/1.35 'Segoe UI', sans-serif;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+.shop .row {
+  margin: 13px 0 4px;
+}
+.shop strong {
+  font-size: 19px;
+}
+.shop .row span {
+  white-space: nowrap;
+  font-weight: 600;
+}
+.shop small {
+  display: block;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  font-size: 14px;
+  margin-top: 4px;
+}
+.shop:hover strong {
+  text-decoration: underline;
+}
+.restaurant-menu > .row {
+  position: sticky;
+  top: -24px;
+  background: var(--cream);
+  padding-block: 10px;
+}
+.restaurant-menu .menu-list {
+  display: block;
+  margin-top: 16px;
+}
+.restaurant-menu .row button {
+  display: grid;
+  place-items: center;
+}
+@media (max-width: 950px) {
+  .shops {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 800px) {
+  .story {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .home-actions a {
+    font-size: 14px;
+    padding: 12px;
+  }
+  .landing footer {
+    flex-direction: column;
+    font-size: 14px;
+  }
+  .return {
+    display: inline-block;
+    padding: 0;
+  }
+  #explore {
+    padding-top: 18px;
+  }
+  #explore .menu-controls {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .menu-controls input {
+    grid-column: 1/-1;
+  }
+  #explore .menu-controls select:last-child {
+    grid-column: 1/-1;
+  }
+  .locate {
+    gap: 6px;
+  }
+  #explore .locate select,
+  .locate .primary {
+    padding: 9px;
+    font-size: 14px;
+    gap: 4px;
+  }
+  #explore > p {
+    font-size: 14px;
+  }
+  .restaurant-menu > .row {
+    top: -16px;
+  }
+}
+@media (max-width: 560px) {
+  .shops {
+    grid-template-columns: 1fr;
+  }
+
+  .cover p {
+    max-width: 310px;
+  }
+  .plate {
+    margin-left: -3vw;
+  }
+}

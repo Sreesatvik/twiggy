@@ -1,0 +1,270 @@
+.landing .site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 8;
+  background: var(--cream);
+  height: 88px;
+  justify-content: space-between;
+  border: none;
+  padding: 0 5%;
+}
+.site-nav > a,
+.site-nav nav,
+.site-nav div {
+  display: flex;
+  align-items: center;
+}
+.site-nav > a {
+  padding: 0;
+}
+.site-nav nav {
+  background: #f4e9d9;
+  padding: 4px;
+  border-radius: 40px;
+}
+.site-nav nav a {
+  display: block;
+  padding: 11px 18px;
+  font-size: 15px;
+  border-radius: 32px;
+}
+.site-nav nav a:hover {
+  background: white;
+}
+.site-nav .primary,
+.landing .home-actions .primary {
+  border-radius: 36px;
+}
+.site-nav .primary {
+  background: var(--ink);
+}
+.site-nav .primary:hover {
+  background: var(--red);
+}
+.landing section {
+  scroll-margin-top: 90px;
+}
+.landing .cover,
+.chapter {
+  width: min(90%, 1320px);
+  margin: auto;
+  padding: clamp(72px, 9vw, 144px) 0;
+}
+.landing .cover {
+  display: grid;
+  grid-template-columns: 49% 51%;
+  align-items: center;
+  text-align: left;
+  min-height: min(76svh, 740px);
+  padding: 40px 0 70px;
+  overflow: visible;
+}
+.landing .cover h1 {
+  font-size: clamp(52px, 7.35vw, 108px);
+}
+.landing .cover p {
+  margin: 26px 0 32px;
+}
+.landing .home-actions {
+  justify-content: flex-start;
+}
+.landing .plate {
+  width: 100%;
+  margin: 0;
+}
+.city-board {
+  background: #fff;
+  border-block: 1px solid var(--line);
+}
+.chapter h2 {
+  font: normal clamp(44px, 5.2vw, 80px)/1.04 Georgia;
+  letter-spacing: -0.055em;
+}
+.city-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 36px 0;
+  gap: 6px;
+}
+.city-tabs button {
+  border-bottom: 3px solid transparent;
+  padding: 10px 18px;
+}
+.city-tabs [aria-pressed='true'] {
+  color: var(--red);
+  border-color: currentColor;
+}
+.local-picks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.local-picks a {
+  padding: 0;
+}
+.local-picks .shop-art {
+  aspect-ratio: 2;
+}
+.local-picks strong,
+.local-picks small {
+  display: block;
+}
+.local-picks strong {
+  margin-top: 15px;
+  font-size: 20px;
+}
+.local-picks small {
+  font-weight: 400;
+  font-size: 15px;
+}
+.all-local {
+  display: inline-block;
+  color: var(--red);
+  padding-left: 0;
+  margin-top: 30px;
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+}
+.split ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: step;
+}
+.split li,
+.split details {
+  border: 0;
+  border-top: 1px solid #cbbdad;
+  padding: 24px 0;
+}
+.split li {
+  position: relative;
+  padding-left: 65px;
+  counter-increment: step;
+}
+.split li:before {
+  content: counter(step, decimal-leading-zero);
+  font: italic 32px Georgia;
+  position: absolute;
+  left: 0;
+  color: var(--red);
+}
+.split h3,
+.split summary {
+  font-size: clamp(18px, 1.55vw, 24px);
+  font-weight: 650;
+  cursor: default;
+}
+.split summary {
+  cursor: pointer;
+}
+.split p {
+  margin-top: 10px;
+  font-size: 17px;
+  max-width: 46ch;
+}
+.landing footer {
+  border-top: 1px solid var(--line);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.landing) {
+    scroll-behavior: smooth;
+  }
+  @supports (animation-timeline: view()) {
+    .local-picks a,
+    .split li,
+    .chapter h2 {
+      animation: arrive linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 85%;
+    }
+  }
+}
+@media (max-width: 1000px) {
+  .site-nav nav a {
+    padding: 11px 9px;
+    font-size: 14px;
+  }
+  .landing .site-nav {
+    padding: 0 3%;
+  }
+}
+@media (max-width: 850px) {
+  .landing .site-nav {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 10px 4%;
+    gap: 8px;
+  }
+  .site-nav nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-around;
+  }
+  .site-nav nav a {
+    padding: 12px 4px;
+    font-size: 13px;
+  }
+  .landing section {
+    scroll-margin-top: 128px;
+  }
+  .landing .cover,
+  .split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .landing .cover {
+    text-align: center;
+    padding: 48px 0 30px;
+  }
+  .landing .cover p {
+    margin: 18px auto 24px;
+  }
+  .landing .cover h1 {
+    font-size: clamp(48px, 13.8vw, 86px);
+  }
+  .landing .home-actions {
+    justify-content: center;
+  }
+  .landing .plate {
+    max-width: 480px;
+    margin: auto;
+  }
+  .city-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 22px 0;
+  }
+  .city-tabs button {
+    padding: 10px 0;
+    font-size: 14px;
+  }
+  .local-picks {
+    grid-template-columns: 1fr;
+  }
+  .local-picks a {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    column-gap: 16px;
+  }
+  .local-picks .shop-art {
+    grid-row: span 2;
+    aspect-ratio: 1.35;
+    text-align: center;
+  }
+  .local-picks .shop-art span {
+    font-size: 12px;
+    padding: 4px 6px;
+    bottom: 5px;
+    left: 5px;
+  }
+  .local-picks strong {
+    align-self: end;
+    margin: 0;
+    font-size: 17px;
+  }
+}
+

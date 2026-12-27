@@ -1,0 +1,218 @@
+.account {
+  display: grid;
+  grid-template-columns: 46% 54%;
+  min-height: 100dvh;
+  background: white;
+}
+.account-art,
+.account-body {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 96px 6%;
+}
+.account-art {
+  background: #fff5e3;
+  overflow: hidden;
+}
+.account-art:after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 32px;
+  background: repeating-conic-gradient(#bd391a 0 25%, transparent 0 50%) 0
+    0/32px 32px;
+}
+.account-art .logo,
+.account-back {
+  position: absolute;
+  top: 32px;
+  left: 7%;
+}
+.account-art .thali {
+  width: 100%;
+  max-width: 550px;
+}
+.account-form {
+  width: min(100%, 416px);
+  min-width: 0;
+}
+.account-form h1 {
+  font:
+    normal 44px/1.12 Georgia,
+    serif;
+  letter-spacing: -1.6px;
+  outline: none;
+  margin: 12px 0 30px;
+}
+.account-form fieldset {
+  min-width: 0;
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+.account-form label,
+.account-form legend {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+.account-form input:not([type='radio']),
+.account-form select {
+  width: 100%;
+  height: 52px;
+  margin-top: 7px;
+  border: 1px solid #b8afa6;
+  border-radius: 9px;
+  background: white;
+  padding: 0 13px;
+  font:
+    400 16px 'Segoe UI',
+    sans-serif;
+}
+.account-form small {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+}
+.password-entry {
+  position: relative;
+}
+.password-entry button {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+}
+.account-form .password-entry input:not([type='radio']) {
+  padding-right: 78px;
+}
+.account-form .primary {
+  width: 100%;
+  margin-top: 26px;
+  min-height: 52px;
+}
+.account-form p {
+  text-align: center;
+  margin-top: 14px;
+}
+.account-form p button,
+.password-entry button {
+  color: var(--red);
+  padding-inline: 6px;
+}
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--red);
+  font-weight: 600;
+  font-size: 14px;
+}
+.progress i {
+  height: 4px;
+  width: 38px;
+  background: currentColor;
+  border-radius: 3px;
+}
+.progress i:first-child {
+  margin-left: 9px;
+}
+.progress .remaining {
+  background: var(--line);
+}
+.request-note {
+  padding: 8px 14px;
+  border-left: 3px solid var(--red);
+  font-size: 14px;
+  color: var(--muted);
+  max-height: 110px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.request-note strong {
+  display: block;
+  color: var(--ink);
+  font-size: 16px;
+}
+.account-grid,
+.diet-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.account-grid label {
+  min-width: 0;
+}
+.account-form .diet-options {
+  margin-top: 20px;
+}
+.diet-options legend {
+  margin-bottom: 8px;
+}
+.account-form .diet-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  min-height: 48px;
+  border: 1px solid #cfc7bf;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.diet-options label:has(:checked) {
+  background: var(--cream);
+  border-color: var(--red);
+}
+.diet-options input {
+  accent-color: var(--red);
+  margin: 0;
+}
+@media (max-width: 760px) {
+  .account {
+    display: block;
+  }
+  .account-art {
+    height: 122px;
+    padding: 0;
+    display: flex;
+  }
+  .account-art .logo {
+    top: 39px;
+    left: 6%;
+  }
+  .account-art .logo i {
+    display: inline;
+    font-size: 22px;
+  }
+  .account-art .thali {
+    position: absolute;
+    right: -23px;
+    top: -13px;
+    width: 174px;
+  }
+  .account-art:after {
+    height: 12px;
+    background-size: 24px 24px;
+  }
+  .account-body {
+    display: block;
+    padding: 12px 6% 36px;
+  }
+  .account-back {
+    position: static;
+    padding-left: 0;
+    margin-bottom: 14px;
+  }
+  .account-form {
+    margin: auto;
+  }
+  .account-form h1 {
+    font-size: 36px;
+    margin-bottom: 22px;
+  }
+}

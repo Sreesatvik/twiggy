@@ -1,0 +1,224 @@
+aside {
+  border-left: 1px solid var(--line);
+  padding: 24px 0 24px 28px;
+}
+.dish,
+.line,
+.preview-card,
+.total,
+.timeline,
+aside section,
+details {
+  border-top: 1px solid var(--line);
+  padding: 16px 0;
+}
+.dish button,
+.qty button,
+.form-error button,
+.cancel-order,
+summary,
+.location {
+  color: var(--red);
+  cursor: pointer;
+}
+.dish button,
+.qty button {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  min-width: 44px;
+}
+.qty {
+  margin-top: 12px;
+}
+.qty button:last-child {
+  border: 0;
+}
+.total strong {
+  animation: change 0.4s;
+}
+@keyframes change {
+  from {
+    background: #ffd1af;
+  }
+}
+.preview-items > div,
+.preview-facts {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 12px 0;
+}
+.preview-facts strong {
+  display: block;
+  font-size: 19px;
+}
+.approval-box,
+.saved {
+  background: var(--cream);
+  padding: 16px;
+}
+.preview-card p,
+.acknowledgement {
+  display: block;
+  margin: 14px 0;
+}
+.not-placed {
+  color: var(--red);
+}
+.timeline {
+  list-style: none;
+  text-transform: capitalize;
+}
+.timeline li {
+  padding: 8px 0;
+}
+[aria-current] {
+  font-weight: bold;
+  color: var(--red);
+}
+
+.workspace aside {
+  flex: none;
+  width: clamp(320px, 26vw, 396px);
+  overflow: auto;
+  padding: 24px;
+  background: #fffcf7;
+  animation: reveal 0.22s ease-out;
+}
+@keyframes reveal {
+  from {
+    transform: translateX(12px);
+    opacity: 0.5;
+  }
+}
+.dismiss,
+.sheet > button:first-child {
+  float: right;
+}
+.workspace aside h2,
+.sheet h2 {
+  margin-bottom: 22px;
+  font: normal 30px Georgia;
+  letter-spacing: -1px;
+}
+.empty-cart {
+  padding: 42px 0;
+  text-align: center;
+}
+.destination,
+.preview-heading {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.preview-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.destination button,
+.preview-heading button {
+  color: var(--red);
+}
+.line small {
+  display: block;
+  margin-bottom: 6px;
+}
+.line .row {
+  align-items: start;
+}
+.qty {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.qty button {
+  padding: 8px;
+}
+.qty button:nth-child(2) {
+  border: 1px solid var(--line);
+}
+.budget {
+  margin-bottom: 24px;
+}
+.budget progress {
+  display: block;
+  width: 100%;
+  height: 8px;
+  accent-color: var(--red);
+  margin-bottom: 6px;
+}
+.preview-card {
+  clear: both;
+}
+.preview-facts {
+  padding: 16px 0;
+  border-block: 1px dashed #cbbca8;
+}
+.approval-box {
+  border-left: 3px solid var(--red);
+}
+.approval-shield {
+  display: none;
+}
+.timeline li {
+  padding-left: 14px;
+  border-left: 2px solid var(--line);
+}
+.timeline li[aria-current] {
+  border-color: var(--red);
+}
+.cartbar {
+  display: none;
+}
+.sheet {
+  background: #fffcf7;
+}
+@media (max-width: 800px) {
+  .chat .cartbar {
+    display: block;
+    margin-bottom: 10px;
+  }
+  .sheet:has(.preview-card) {
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+  }
+}
+
+.order-update {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  color: var(--ink);
+  font-size: 14px;
+  border-top: 1px solid var(--line);
+}
+.order-update button, .cancel-order, .preview-card > button, .timeline + button {
+  min-height: 44px;
+}
+.thread, .assistant, .preview-items, .line, .sheet { overflow-wrap: anywhere; }
+.timeline li { padding-block: 7px; }
+.timeline li[aria-current] { font-weight: 700; }
+@media (prefers-reduced-motion: reduce) {
+  .total strong { animation: none; }
+}
+.preview-heading > div { display: grid; gap: 2px; }
+.preview-heading small { font-size: 14px; color: var(--muted); }
+.preview-heading button { min-height: 44px; }
+.timeline { text-transform: none; }
+.timeline li { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.timeline time { font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.acknowledgement, .approval-page label:has(input[type=checkbox]) {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 10px;
+  cursor: pointer;
+}
+.acknowledgement input, .approval-page input[type=checkbox] {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  accent-color: var(--red);
+}

@@ -1,0 +1,127 @@
+﻿.account-panel {
+  width: min(540px, 94%);
+  padding: 24px 30px 28px;
+}
+.account-panel .modal-header {
+  align-items: center;
+  margin-bottom: 14px;
+}
+.account-panel h2,
+.live-list h1 {
+  font:
+    normal 36px/1.1 Georgia,
+    serif;
+  letter-spacing: -1.5px;
+}
+.account-panel .modal-header button {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--cream);
+}
+.account-switch,
+.view-switch {
+  display: flex;
+  border-radius: 12px;
+  background: #f5f1eb;
+  padding: 4px;
+}
+.account-switch {
+  margin-bottom: 24px;
+}
+.account-switch button,
+.view-switch button {
+  flex: 1;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+}
+.account-switch [aria-pressed='true'],
+.view-switch [aria-pressed='true'] {
+  background: white;
+  color: var(--red);
+  box-shadow: 0 1px 4px #3521101c;
+}
+.account-panel p,
+.account-panel summary,
+.coordinates-heading,
+.saved-address {
+  font-size: 14px;
+}
+.account-panel p {
+  margin: 5px 0 10px;
+}
+.account-panel [role='status'],
+.account-panel .coordinates-heading button,
+.saved-address button {
+  color: var(--red);
+}
+.account-panel .field-label {
+  color: var(--ink);
+  min-width: 0;
+  margin: 9px 0;
+}
+.account-panel :is(input, select, textarea) {
+  font-size: 16px;
+  min-height: 44px;
+  border-color: var(--line);
+}
+.account-panel .button,
+.account-panel .primary {
+  margin-top: 12px;
+}
+.account-panel details {
+  padding: 10px 0;
+}
+.coordinates-heading,
+.saved-address,
+.saved-address strong {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.coordinates-heading {
+  justify-content: space-between;
+}
+.saved-address {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.saved-address > div {
+  flex: 1;
+  min-width: 130px;
+}
+.saved-address > div > span {
+  color: var(--muted);
+}
+.default-tag {
+  background: #fff0e4;
+  color: var(--red);
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+@media (max-width: 540px) {
+  .account-panel {
+    padding: 18px;
+  }
+  .account-panel h2 {
+    font-size: 30px;
+  }
+  .account-switch button {
+    padding: 8px 4px;
+    gap: 4px;
+  }
+  .account-panel .field-grid {
+    gap: 8px;
+  }
+  .account-panel .field-grid:nth-of-type(2) {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

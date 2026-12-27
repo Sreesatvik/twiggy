@@ -1,0 +1,28 @@
+﻿.approval-page {
+  width: min(90%, 480px);
+  margin: 8vh auto;
+  display: grid;
+  gap: 32px;
+}
+.approval-page form,
+.approval-page [role='status'] {
+  display: grid;
+  gap: 20px;
+}
+.approval-page h1 {
+  font-size: 40px;
+}
+.approval-page input:not([type='checkbox']) {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-top: 6px;
+}
+.approval-page .row {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+.approval-page [role='alert'] {
+  color: var(--red);
+}
